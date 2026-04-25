@@ -152,6 +152,12 @@ RPC → Promise → Payment
 ## Структура проекта
 
 ```
+datasets/
+    accounts.csv
+    collection_cases.csv
+    contact_events.csv
+    payments.csv
+
 setup/
     create_tables.sql
     import_csv.sql
